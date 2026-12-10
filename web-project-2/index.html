@@ -1,0 +1,120 @@
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Luckiest+Guy&display=swap");
+</style>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Blackjack</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Blackjack</h1>
+    </header>
+    <main id="playing-cards">
+      <p>
+        The purpose of this page is to educate you on the basics of the hit card
+        game Blackjack! On this page you will learn about the basics of
+        blackjack, how its played, what types of playing cards it utilizes, and
+        more! This page is for those who are interested in learning how to play
+        blackjack for the first time with no prior knowledge/experience.
+      </p>
+      <h2>What is Blackjack?</h2>
+      <p>
+        Blackjack <i>(also referred to as twenty-one)</i>, is a a table card
+        game where you play against the dealer. The primary objective is to
+        recieve a hand that is as close as possible to 21, without going over.
+      </p>
+      <img src="blackjack-photo.png" alt="People playing a lively card game at a casino table with chips and a dealer.">
+      <h2>How the Cards Work</h2>
+      <ul>
+        <li>
+          <b>Numbered Cards (2-10)</b> = Number value equivalent to number on
+          card.
+        </li>
+        <li><b>Face Cards (J, Q, K)</b> = All have a value of 10.</li>
+        <li>
+          <b>Aces</b> = Can either be valued at 1 or 11, depending on what
+          benefits the current hand more.
+        </li>
+      </ul>
+      <h2>How to Play</h2>
+      <ol>
+        <li>
+          The game starts with all participats placing their bets, following
+          with them recieving two faced up cards. After, the dealer draws
+          themselves one faced up and one faced down card, leaving it a mystery
+          until the end.
+        </li>
+        <li>
+          Players take turns adding up their own cards and deciding whether they
+          should <b>hit</b> or <b>stand</b>. Hiting being the action of asking
+          for another card to add to your total, and standing is the action of
+          being satisfied with your current hand and making no changes.
+        </li>
+        <li>
+          If your initial hand is equivalent to 21 or you drew cards that add up
+          to 21, your automatically safe and your turn in the cycle is skipped.
+          However if you draw cards that go over 21, you automatically lose and
+          your out of the round.
+        </li>
+        <li>
+          Once all players are satisfied with their hand, the dealer reveals
+          their hidden card and begins drawing until their hand reaches a number
+          of 17 or higher. All players who draw a smaller number than the dealer
+          lose, and anyone who draws a higher number without going over wins.
+          <i>
+            (Note: If the dealer busts, any player who is still in that round
+            wins, regardless of their point value.)</i
+          >
+        </li>
+        <li>
+          Finally, if there is a tie between a player and the dealer, this
+          results in a "<b>push</b>" and no money is paid out either way.
+        </li>
+      </ol>
+      <h2>Card Examples</h2>
+      <div class="card">
+        <div class="left">A<br />&#9824;</div>
+        <div class="middle"><span class="big">&#9824;</span></div>
+        <div class="right">A<br />&#9824;</div>
+      </div>
+      <div class="card red">
+        <div class="left">7<br />&#9830;</div>
+        <div class="middle">
+          <span class="big">
+            &#9830; &#9830;<br />
+            &#9830;<br />
+            &#9830; &#9830;<br />
+            &#9830; &#9830;</span
+          >
+        </div>
+        <div class="right">7<br />&#9830;</div>
+      </div>
+      <div class="card red">
+        <div class="left">10<br />&#9829;</div>
+        <div class="middle">
+          <span class="average"
+            >&#9829; &#9829;<br />
+            &#9829;<br />
+            &#9829; &#9829;<br />
+            <span class="rotate"
+              >&#9829; &#9829;<br />
+              &#9829;<br />
+              &#9829; &#9829;</span
+            ></span
+          >
+        </div>
+        <div class="right">10<br />&#9829;</div>
+      </div>
+    </main>
+    <footer>
+        <p>Sebastian Toledo</p>
+        <p>COSW20 Fall Semester</p>
+        <p>10/13/26</p>
+      </footer>
+  </body>
+</html>

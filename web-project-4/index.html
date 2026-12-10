@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header>Bulma</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#Getting_Started">Getting Started</a>
+    <a class="nav-link" href="#Layout_and_Grid_System">Layout and Grid System</a>
+    <a class="nav-link" href="#Components_and_Elements">Components and Elements</a>
+    <a class="nav-link" href="#Best_Practices">Best Practices</a>
+  </nav>
+
+  <header class="page-header">
+    <h1>What is Bulma?</h1>
+  </header>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>Bulma is a modern, open source CSS framework that allows website developers to build their
+        website designs without having to develop their CSS from scratch. Bulma provides prebuilt CSS 
+        code for common elements such as buttons, nav bars, forms, columns, etc. which helps significantly
+        speed up website development.
+      </p>
+      <p>Bulma bases its prebuilt code on Flexbox and CSS grid, is built to be 100% responsive 
+        and prioritizes a mobile first-design, does not require any JavaScript, and is completely 
+        free to use!
+      </p>
+      <img src="BulmaLogo.png" alt="The official Bulma website logo.">
+    </section>
+
+    <section class="main-section" id="Getting_Started">
+      <header>Getting Started</header>
+      <p>Getting started with Bulma is a lot easier than you'd think! Bulma can be included directly
+        into your code using a CDN link.
+      </p>
+      <p>Here's an example: </p>
+      <pre><code>link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+</code></pre>
+<p>Some things to note: </p>
+      <ul>
+        <li>CDN link is a great option for importing bulma since its ready in one link.</li>
+        <li>CDN files load fast because it comes from nearby servers, and some browsers
+          can have it already cached.
+        </li>
+        <li>The CDN link method does require internet connection to work, and its functionality
+          is dependant on the CDN staying up.
+        </li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Layout_and_Grid_System">
+      <header>Layout and Grid System</header>
+      <p>There are many classes that can be preassigned to elements to help speed up website layout, with two being: </p>
+      <pre><code>div class="container"
+div class="columns"
+ div class="column"
+ div class="column"
+</code></pre>
+      <ul>
+        <li><code>.container</code>: centers webpage content horizontally by combining auto left and right margins
+        <code>margin: 0 auto</code> with responsive <code>max-width</code> breakpoints.</li>
+        <li><code>.columns</code>: creates a flexible grid items within a parent denoted by the <code>.columns</code>
+        class using flexbox. All <code>.column</code> classes within a <code>.columns</code> wrapper share an equal width.</li>
+      </ul>
+      <pre><code>Hidden on mobile
+div class="is-hidden-mobile"
+
+Hidden on tablet and below
+div class="is-hidden-tablet"
+
+Hidden on desktop and below
+div class="is-hidden-desktop"
+</code></pre>
+<p>You can also quickly hide certain elements using keywords such as <code>is-hidden-mobile</code> to hide that elements on mobile.
+  This system also works like a hierarchy, so using <code>is-hidden-desktop</code> for example hides elements on those screens and below.</p>
+    </section>
+
+    <section class="main-section" id="Components_and_Elements">
+      <header>Components and Elements</header>
+      <p>Bulma makes it very easy and accessible to use very common elements. For example, the button:</p>
+      <img src="buttonexample.png" alt="Picture showing the output of the button elements." class="button_picture">
+      <pre><code>button class="button is-primary" Primary
+button class="button is-success" Success
+button class="button is-danger" Danger
+button class="button is-warning" Warning
+        
+button class="button is-small" Small
+button class="button is-medium" Medium
+button class="button is-large" Large</code></pre>
+      <p>You can fully setup a buttons style by class wording. This is what the code for a nav bar using bulma would look like:</p>
+      <pre><code>div class="navbar-start"
+a class="navbar-item" href="#"Home
+a class="navbar-item" href="#"About
+a class="navbar-item" href="#"Contact
+</code></pre>
+<p>You can simply use a preset style with its corresponding name in the class and it will automatically use the style for you.</p>
+    </section>
+
+    <section class="main-section" id="Best_Practices">
+      <header>Best Practices</header>
+      <p>Its important to understand what the best practices are when using bulma to not clutter or inflate your code. Some tips
+        and recommendations whilst building using bulma are:
+      </p>
+      <ul>
+        <li>To use semantic HTML elements alongside Bulma classes.</li>
+        <li>Make sure to use responsive classes that support multiple screen sizes.</li>
+        <li>Keep HTML elements organized and avoid unnecessarily nesting elements.</li>
+        <li>Keep your styling patterns consistent throughout your code when using the bulma classes.</li>
+        <li>Effectively combine bulma classes to avoid clutter.</li>
+        <li>Make sure you use the bulma styling presets in favor of accessibility for all users.</li>
+      </ul>
+      <p>Overall, bulma is a great tool that helps use common element styling to speed up the development process of
+        a website. Learning the classes language, knowing how to work with it effeciently, and ensuring best practices with
+        coding structure and accessibility are key steps to get the most out of bulma and having the best website output possible. 
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Sebastian Toledo &middot; COSW 20 &middot; Fall 2026
+  </footer>
+
+</body>
+</html>

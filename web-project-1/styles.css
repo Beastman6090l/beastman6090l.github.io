@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Noto Sans", sans-serif;
+}
+body {
+  margin-right: 10%;
+  margin-left: 10%;
+  background-color: #22AAA1;
+}
+h1 {
+  text-align: center;
+  font-family: "Luckiest Guy", cursive;
+}
+
+label {
+  font-weight: bold;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  color: #3C6997;
+}

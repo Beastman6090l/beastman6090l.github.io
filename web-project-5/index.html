@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+  <header id="header">
+    <div id="brand">
+      <img id="header-img" src="pizzalogoreal.jpg" alt="Penny's Pizza Parlor logo">
+      <h1>Penny's Pizza Parlor</h1>
+    </div>
+    <nav id="nav-bar">
+      <a class="nav-link" href="#popular-items">Popular Items</a>
+      <a class="nav-link" href="#why-us">Why Us</a>
+      <a class="nav-link" href="#fill-in">Rewards</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="video-section">
+      <iframe id="video" src="https://www.youtube.com/embed/wX8foM1z7S0?si=q3FEuJ4csmg43IHk"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    
+    <section id="popular-items">
+      <h2>Our Popular Picks</h2>
+      <article class="product">
+        <h3>The Classic Pepperoni</h3>
+        <img class="product-image" src="pepperoni pizza.jpg" alt="Image of a pepperoni pizza.">
+        <p class="price"><strong>$7.99</strong></p>
+        <p>A true classic! Just our standard pepperoni pizza with our own love baked into it!</p>
+      </article>
+
+      <article class="product">
+        <h3>Detroit Style Meat lovers</h3>
+        <img class="product-image" src="meatlovers.jpeg" alt="Image of a detroit-style pizza with three meats.">
+        <p class="price"><strong>$12.99</strong></p>
+        <p>Our Detroit style with crunchy, cheesy edges now with three meats to get the best from all worlds.</p>
+      </article>
+      
+      <article class="product">
+        <h3>New York Traditional Style</h3>
+        <img class="product-image" src="nypizza.webp" alt="Image of a New York style pizza topped with fresh basil and ricotta.">
+        <p class="price"><strong>$10.99</strong></p>
+        <p>Our New York adaptation with fresh basil and ricotta to really bring in that traditional New York style flavor you know and love.</p>
+      </article>
+    </section>
+
+    <section id="why-us">
+      <h2>Why should you buy from us?</h2>
+      <ul id="features">
+        <li><b>Good quality ingredients.</b> We use fresh dough made in-house, fresh cheese, special house-made marinara sauces with authentic spices, and fresh toppings.</li>
+        <li><b>We offer great value deals.</b> We strive to offer portions that make you feel you're getting your money's worth.</li>
+        <li>We offer <b>great, friendly</b> service with numerous high rated reviews. We ensure your experience goes smoothly and offer refunds otherwise.</li>
+        <li>We offer a <b>wide variety</b> of different options to choose from, allowing for diverse experiences upon each visit.</li>
+    </section>
+
+    <section id="fill-in">
+      <h2>Wish to get more from your visits?</h2>
+      <p>Sign up today to earn rewards and exclusive deals when you order from us!</p>
+  <form id="form" action="https://www.freecodecamp.org/email-submit">
+    <input id="email" placeholder="Example: username@email.com" type="email" name="email">
+    <input id="submit" type="submit">
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>Sebastian Toledo</p>
+  <p>COSW 20</p>
+  <p>Fall Semester 12/2/26</p>
+  <p class="disclaimer"><i>Penny's Pizza Parlor is a fictional company created for this project assignment.</i></p>
+</footer>
+</body>
+</html>

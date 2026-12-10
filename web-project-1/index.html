@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Video Game Survey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1 id="title">Video Game Survey</h1>
+  </header>
+  <main>
+    <img src="https://images.pexels.com/photos/7241436/pexels-photo-7241436.jpeg"
+      alt="A person sitting down with a controller in their hand.">
+    <p id="description">
+      Please complete this survey to help us determine your preferred gameplay style when picking out what video games
+      you enjoy playing the most.
+    </p>
+    <form method="post" action="" id="survey-form">
+      <p>
+        <label id="name-label" for="name">Name</label>
+        <input id="name" type="text" placeholder="Ex: John Pork" required>
+      </p>
+      <p>
+        <label id="email-label" for="email">Email</label>
+        <input id="email" type="email" placeholder="Ex: hello@email.com" required>
+      </p>
+      <p>
+        <label id="number-label" for="number">Age</label>
+        <input id="number" type="number" min="3" max="100" placeholder="Enter your age">
+      </p>
+
+      <label for="dropdown">What is your preferred gameplay intesity?</label>
+      <p>
+        <select id="dropdown" name="preferred-gameplay" required>
+          <option value="">--Please choose an option--</option>
+          <option value="casual">Casual</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </p>
+      <p>What gameplay style/dynamics do you enjoy the most?<br> <i>Choose all that apply.</i></p>
+      <p>
+        <label>
+          <input type="checkbox" value="story"> Story
+        </label><br>
+
+        <label>
+          <input type="checkbox" value="progression"> Progression
+        </label><br>
+
+        <label>
+          <input type="checkbox" value="competitive"> Competitive
+        </label><br>
+
+        <label>
+          <input type="checkbox" value="coop"> Co-op
+        </label><br>
+      </p>
+
+      <p>Of what game genre have you played the most of?</p>
+      <p>
+        <label>
+          <input type="radio" name="user-input" value="aaa-game"> AAA (Triple-A) Games
+        </label><br>
+
+        <label>
+          <input type="radio" name="user-input" value="indie-game"> Indie Games
+        </label><br>
+
+        <label>
+          <input type="radio" name="user-input" value="other"> Other
+        </label><br>
+
+        <label>
+          <input type="radio" name="user-input" value="unsure"> Unsure/Balance of All
+        </label><br>
+      </p>
+
+      <p for="message">What are your personal favorite games? What are you best experiences/achievements from
+        playing games you enjoy? Tell me about it!</p>
+      <p>
+        <textarea id="message" name="message" rows="10" cols="50" placeholder="Type your text here..."></textarea>
+      </p>
+      <input id="submit" type="submit">
+    </form>
+  </main>
+  <footer>
+    <p>Sebastian T. September 2026 COSW 20 Web Project 1</p>
+  </footer>
+</body>
+
+</html>

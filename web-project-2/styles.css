@@ -1,0 +1,106 @@
+* {
+  font-family: "Comic Relief", system-ui;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+}
+
+h1, 
+h2 {
+  font-family: "Luckiest Guy", cursive;
+  color: white;
+  background-color: black;
+}
+
+body {
+  background-color: rgb(226, 114, 114);
+}
+
+.card {
+  width: 130px;
+  height: 190px;
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid #16161d;
+  padding: 4px 6px;
+  background-color: #fffdf5;
+}
+
+.average {
+  font-size: 24px;
+  word-spacing: 0.5rem;
+}
+
+.big {
+  font-size: 35px;
+}
+
+.red {
+  color: red;
+}
+
+.rotate {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#playing-cards p {
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+}
+
+#playing-cards h2 {
+  text-align: center;
+  width: 100%;
+  margin: 0.5rem 0 0.2rem;
+}
+
+#playing-cards ul,
+ol {
+  display: flex;
+  text-align:center;
+  list-style-position: inside;
+  padding: 10px;
+  flex-direction: column;
+  width: 100%;
+}
+
+.left {
+  align-self: flex-start;
+  font-size: 20px;
+}
+
+.middle {
+  text-align: center;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right {
+  align-self: flex-end;
+  transform: rotate(180deg); /* Cool feature I didnt know about before until doing research */
+  font-size: 20px;
+}
+
+footer {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
